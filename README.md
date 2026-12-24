@@ -1,5 +1,9 @@
 # Empty Mug, 3 PM: The Refill Text
 
+![make.fun](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd.svg)
+![rank](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd/febry10/empty-mug-refill-20261224/rank.svg)
+![reward](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd/febry10/empty-mug-refill-20261224/reward.svg)
+
 make.fun entry for **"Empty Mug, 3 PM: The Refill Text"**
 ([bounty](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd)).
 
