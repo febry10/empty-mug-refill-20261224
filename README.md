@@ -22,7 +22,11 @@ begging its owner for an afternoon refill:
 ## How it works
 
 `main.py` (Python 3.13, standard library only) writes the text to
-`/output/entry.txt`.
+`/output/entry.txt`. The module documents the entry contract in its
+docstring (single line, under the 159-character limit), and
+`write_entry()` checks that contract — single line, under
+`MAX_ENTRY_CHARS` — before writing, so a bad edit fails loudly
+instead of producing an invalid entry.
 
 ## License
 
